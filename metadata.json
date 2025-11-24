@@ -1,0 +1,7 @@
+{
+  "name": "Songkhla Flood Rescue / ช่วยน้ำท่วมสงขลา",
+  "description": "An emergency response application for flood victims in Songkhla to report their location and status for rescue units.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
